@@ -4,7 +4,7 @@ How to mitigate:
 
 There are 3 options:
 
-1. Leave recursion enabled if the DNS server stays on a corporate network that cannot be reached by untrusted clients
+1.Leave recursion enabled if the DNS server stays on a corporate network that cannot be reached by untrusted clients
 
 2.Dont allow public access to DNS servers doing recursion
 
