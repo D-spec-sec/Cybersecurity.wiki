@@ -1,0 +1,10 @@
+![image](https://github.com/D-spec-sec/Cybersecurity/assets/172300374/a8179f1c-3f27-4f6e-942b-fe17a4cc53a8)
+
+How to mitigate:
+
+ 	There are 3 options:
+1. Leave recursion enabled if the DNS server stays on a corporate netwok that cannot be reached by untrusted clients
+
+2.Dont allow public access to DNS servers doing recurison
+
+3.Disable Recursion
